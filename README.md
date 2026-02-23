@@ -1,24 +1,7 @@
-# my-vue2-project
 
-## Project setup
-```
+node 11.6.2
 npm install
-```
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+运行 npm run serve
 
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+从服务器获取数字的操作封装为一个模块，然后需要的话，从模块中获取。然后加载页面，或者更新页面，这个过程放在页面里，做到交互的归页面，数据的归模块
